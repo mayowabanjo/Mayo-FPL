@@ -1,0 +1,15 @@
+{
+  "canonical_production_pass": false,
+  "captured_utc": "2026-12-18T05:36:41.518463+00:00",
+  "checks": "Data structure, cross-file consistency, timestamp, SHA256 only",
+  "deadline_utc": "2026-12-19T11:00:00+00:00",
+  "failures": [],
+  "fixture_count": 380,
+  "forecast_present": false,
+  "optimizer_complete": false,
+  "player_count": 683,
+  "snapshot_directory": "freezes/GW16_2026-27/early",
+  "source_manifest_sha256": "fb86f54876e07c87b1f79eddb88d25aa7bad3a2443a172bc7a5df086149647f0",
+  "status": "PASS_DATA_INTEGRITY_ONLY",
+  "team_count": 20
+}
