@@ -1,0 +1,27 @@
+{
+  "canonical_production_pass": false,
+  "captured_utc": "2026-12-18T05:36:41.518463+00:00",
+  "fixture_count": 380,
+  "gameweek": 16,
+  "github_run_attempt": "1",
+  "github_run_id": "50233513892",
+  "hours_before_deadline": 29.388,
+  "limitations": "Data only: no R3/R11 approval, Elo proof, current private squad, Wildcard search, or model predictions certified.",
+  "official_deadline_utc": "2026-12-19T11:00:00+00:00",
+  "optimizer_completeness_certificate_present": false,
+  "player_count": 683,
+  "production_forecast_present": false,
+  "release": "data-freeze-v1",
+  "sha256": {
+    "bootstrap-static.json": "94184d799135328a254276dd51043e90810c645f51210931eb42e6b2f4e28adf",
+    "fixtures.json": "77098d09cc2884d3f81ad8bd6c1ae0af8624f92206bb2426ddbefd8856a9128d"
+  },
+  "slot": "early",
+  "sources": {
+    "bootstrap-static.json": "https://fantasy.premierleague.com/api/bootstrap-static/",
+    "fixtures.json": "https://fantasy.premierleague.com/api/fixtures/"
+  },
+  "team_count": 20,
+  "type": "OFFICIAL_FPL_DATA_ONLY",
+  "user_squad_state_present": false
+}
