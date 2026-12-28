@@ -1,0 +1,3 @@
+6d90f4412fa77fb01e7407aa6d6c1b9dbf4959ae66cb5c5e88ed19ef7d7a845b  bootstrap-static.json
+13a591504082f9f13b6e29e7fbbd9a4320f191890c844cddc9a5b8fe87cb4f7a  fixtures.json
+61662d76cf9fda14e2f661637cbff6a43b4a2cbd4e1be12afc44dcdfa1c5cad0  FREEZE_MANIFEST.json
